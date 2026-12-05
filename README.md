@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/maithili952006/DSA_Java/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/maithili952006/DSA_Java/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/maithili952006/DSA_Java/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/maithili952006/DSA_Java/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/maithili952006/DSA_Java/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/maithili952006/DSA_Java/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/maithili952006/DSA_Java/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/maithili952006/DSA_Java/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/maithili952006/DSA_Java/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/maithili952006/DSA_Java/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/maithili952006/DSA_Java/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/maithili952006/DSA_Java/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/maithili952006/DSA_Java/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/maithili952006/DSA_Java/tree/master/0215-kth-largest-element-in-an-array) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/maithili952006/DSA_Java/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/maithili952006/DSA_Java/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/maithili952006/DSA_Java/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/maithili952006/DSA_Java/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/maithili952006/DSA_Java/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/maithili952006/DSA_Java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/maithili952006/DSA_Java/tree/master/0142-linked-list-cycle-ii) |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/maithili952006/DSA_Java/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/maithili952006/DSA_Java/tree/master/0075-sort-colors) |
 ## Counting
 |  |
 | ------- |
@@ -576,4 +580,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/maithili952006/DSA_Java/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/maithili952006/DSA_Java/tree/master/2149-rearrange-array-elements-by-sign) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/maithili952006/DSA_Java/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
