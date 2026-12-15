@@ -1,4 +1,3 @@
-
 class Solution {
     public void nextPermutation(int[] nums) {
 
@@ -13,7 +12,7 @@ class Solution {
             }
         }
 
-        // Step 2: If no breakpoint exists
+        // Step 2: If no breakpoint is found
         if (ind == -1) {
             reverse(nums, 0, n - 1);
             return;
@@ -22,23 +21,26 @@ class Solution {
         // Step 3: Find the next greater element
         for (int i = n - 1; i > ind; i--) {
             if (nums[i] > nums[ind]) {
-                int temp = nums[i];
-                nums[i] = nums[ind];
-                nums[ind] = temp;
+                swap(nums, i, ind);
                 break;
             }
         }
 
-        // Step 4: Reverse the remaining part
+        // Step 4: Reverse the remaining elements
         reverse(nums, ind + 1, n - 1);
     }
 
+    // Swap method
+    private void swap(int[] nums, int i, int j) {
+        int temp = nums[i];
+        nums[i] = nums[j];
+        nums[j] = temp;
+    }
+
+    // Reverse method
     private void reverse(int[] nums, int start, int end) {
         while (start < end) {
-            int temp = nums[start];
-            nums[start] = nums[end];
-            nums[end] = temp;
-
+            swap(nums, start, end);
             start++;
             end--;
         }
