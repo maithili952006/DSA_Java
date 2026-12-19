@@ -1,29 +1,29 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        if(nums == null || nums.length == 0){
-            return 0;
-        }
 
-        int maxEndHere = nums[0];
-        int minEndHere = nums[0];
-        int result = nums[0];
+        int n = nums.length;
 
-        for(int i = 1; i < nums.length;i++){
-            int current = nums[i];
+        int pre = 1;
+        int suff = 1;
 
-            if(current < 0){
-                int temp = maxEndHere;
-                maxEndHere = minEndHere;
-                minEndHere = temp;
+        int ans = Integer.MIN_VALUE;
+
+        for(int i = 0; i < n; i++){
+            if (pre == 0){
+                pre = 1;
             }
 
-            //finding the max and min elements
-            maxEndHere = Math.max(current, maxEndHere * current);
+            if(suff == 0){
+                suff = 1;
+            }
 
-            minEndHere = Math.min(current, minEndHere * current);
+            pre = pre * nums[i];
 
-            result = Math.max(result, maxEndHere);
-        } 
-        return result;
+            suff = suff * nums[n - i - 1];
+
+            ans = Math.max(ans,Math.max(pre,suff));
+        }
+
+        return ans;
     }
 }
