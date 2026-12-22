@@ -1,31 +1,42 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int[] result = {-1, -1};
-        result[0] = findBound(nums, target, true);
-        result[1] = findBound(nums, target, false); // Fixed typo: reslut -> result
-        return result;
-    }
+        int n = nums.length;
 
-    private int findBound(int[] nums, int target, boolean isFirst) {
-        int left = 0, right = nums.length - 1;
-        int bound = -1; // Declare and initialize bound
+        int low = 0;
+        int high = n - 1;
+        int start = -1;
+        int end = -1;
 
-        while (left <= right) {
-            int mid = left + (right - left) / 2;
+        while(low <= high){
+            int mid = low+(high - low) / 2;
 
-            if (nums[mid] == target) {
-                bound = mid;
-                if (isFirst) {
-                    right = mid - 1; // Search left for first occurrence
-                } else {
-                    left = mid + 1;  // Search right for last occurrence
-                }
-            } else if (nums[mid] < target) {
-                left = mid + 1;
-            } else {
-                right = mid - 1;
+            if(nums[mid] == target){
+                start = mid;
+                high = mid - 1;
+            }else if(nums[mid] < target){
+                low = mid+1;
+            }else{
+                high = mid - 1;
             }
         }
-        return bound; // Return after the loop finishes
+
+        low = 0;
+        high = n - 1;
+
+        while(low <= high){
+            int mid = low+(high - low) / 2;
+
+            if(nums[mid] == target){
+                end = mid;
+                low = mid + 1;
+            }else if(nums[mid] < target){
+                low = mid+1;
+            }else{
+                high = mid - 1;
+            }
+        }
+
+        return new int[]{start,end};
+
     }
 }
