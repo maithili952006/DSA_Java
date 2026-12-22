@@ -1,10 +1,40 @@
 class Solution {
-    public int search(int[] nums, int target) {
-        for(int i = 0; i < nums.length;i++){
-            if(nums[i] == target){
-                return i;
+    public int search(int[] nums, int k) {
+
+        int n = nums.length;
+
+        int low = 0;
+        int high = n - 1;
+
+        while(low <= high){
+
+            int mid = low + (high - low) / 2;
+
+            if(nums[mid] == k){
+                return mid;
+            }
+
+            // Left half is sorted
+            if(nums[low] <= nums[mid]){
+
+                if(nums[low] <= k && k <= nums[mid]){
+                    high = mid - 1;
+                }else{
+                    low = mid + 1;
+                }
+            }
+
+            // Right half is sorted
+            else{
+
+                if(nums[mid] <= k && k <= nums[high]){
+                    low = mid + 1;
+                }else{
+                    high = mid - 1;
+                }
             }
         }
+
         return -1;
     }
 }
